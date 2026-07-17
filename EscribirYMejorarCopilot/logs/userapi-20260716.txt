@@ -1,0 +1,125 @@
+2026-07-16 17:35:36.567 -06:00 [INF] Saved 2 entities to in-memory store.
+2026-07-16 17:35:36.913 -06:00 [INF] Now listening on: http://localhost:5026
+2026-07-16 17:35:36.919 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-16 17:35:36.921 -06:00 [INF] Hosting environment: Development
+2026-07-16 17:35:36.924 -06:00 [INF] Content root path: C:\Programacion\C#\EscribirYMejorarCopilot
+2026-07-16 17:40:46.573 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/ - null null
+2026-07-16 17:40:46.646 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-16 17:40:46.653 -06:00 [INF] ➡️ GET / iniciada
+2026-07-16 17:40:46.659 -06:00 [INF] ⬅️ GET / - 404 - 8ms
+2026-07-16 17:40:46.697 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/ - 404 0 null 129.0367ms
+2026-07-16 17:40:46.705 -06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5026/, Response status code: 404
+2026-07-16 17:40:46.762 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/favicon.ico - null null
+2026-07-16 17:40:46.771 -06:00 [INF] ➡️ GET /favicon.ico iniciada
+2026-07-16 17:40:46.776 -06:00 [INF] ⬅️ GET /favicon.ico - 404 - 4ms
+2026-07-16 17:40:46.779 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/favicon.ico - 404 0 null 18.8664ms
+2026-07-16 17:40:46.788 -06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5026/favicon.ico, Response status code: 404
+2026-07-16 17:40:57.564 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/ - null null
+2026-07-16 17:40:57.584 -06:00 [INF] ➡️ GET / iniciada
+2026-07-16 17:40:57.592 -06:00 [INF] ⬅️ GET / - 404 - 7ms
+2026-07-16 17:40:57.603 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/ - 404 0 null 39.0497ms
+2026-07-16 17:40:57.634 -06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5026/, Response status code: 404
+2026-07-16 17:41:14.889 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/ - null null
+2026-07-16 17:41:14.895 -06:00 [INF] ➡️ GET / iniciada
+2026-07-16 17:41:14.899 -06:00 [INF] ⬅️ GET / - 404 - 4ms
+2026-07-16 17:41:14.904 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/ - 404 0 null 15.2095ms
+2026-07-16 17:41:14.913 -06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5026/, Response status code: 404
+2026-07-16 17:41:18.426 -06:00 [INF] Application is shutting down...
+2026-07-16 17:41:28.960 -06:00 [INF] Saved 2 entities to in-memory store.
+2026-07-16 17:41:29.221 -06:00 [INF] Now listening on: http://localhost:5026
+2026-07-16 17:41:29.228 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-16 17:41:29.237 -06:00 [INF] Hosting environment: Development
+2026-07-16 17:41:29.247 -06:00 [INF] Content root path: C:\Programacion\C#\EscribirYMejorarCopilot
+2026-07-16 17:41:39.094 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger - null null
+2026-07-16 17:41:39.178 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger - 301 0 null 86.2095ms
+2026-07-16 17:41:39.196 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/index.html - null null
+2026-07-16 17:41:39.338 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/index.html - 200 null text/html;charset=utf-8 143.1533ms
+2026-07-16 17:41:39.367 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui.css - null null
+2026-07-16 17:41:39.367 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/index.css - null null
+2026-07-16 17:41:39.371 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-16 17:41:39.374 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-bundle.js - null null
+2026-07-16 17:41:39.378 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/index.js - null null
+2026-07-16 17:41:39.417 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/index.js - 200 null application/javascript;charset=utf-8 39.1274ms
+2026-07-16 17:41:39.420 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/index.css - 200 152 text/css 52.6963ms
+2026-07-16 17:41:39.420 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui.css - 200 26499 text/css 53.1085ms
+2026-07-16 17:41:39.440 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-standalone-preset.js - 200 77731 text/javascript 68.8665ms
+2026-07-16 17:41:39.445 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-bundle.js - 200 421507 text/javascript 71.4855ms
+2026-07-16 17:41:39.714 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/openapi/v1.json - null null
+2026-07-16 17:41:39.724 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-16 17:41:39.733 -06:00 [INF] ➡️ GET /openapi/v1.json iniciada
+2026-07-16 17:41:39.742 -06:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-16 17:41:39.748 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/favicon-32x32.png - null null
+2026-07-16 17:41:39.759 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/favicon-32x32.png - 200 628 image/png 11.5693ms
+2026-07-16 17:41:40.093 -06:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-16 17:41:40.097 -06:00 [INF] ⬅️ GET /openapi/v1.json - 200 - 367ms
+2026-07-16 17:41:40.101 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/openapi/v1.json - 200 null application/json;charset=utf-8 386.7707ms
+2026-07-16 17:42:17.174 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/api/Users - null null
+2026-07-16 17:42:17.180 -06:00 [INF] ➡️ GET /api/Users iniciada
+2026-07-16 17:42:17.184 -06:00 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (EscribirYMejorarCopilot)'
+2026-07-16 17:42:17.237 -06:00 [INF] Route matched with {action = "GetAllUsers", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllUsers() on controller UserManagementAPI.Controllers.UsersController (EscribirYMejorarCopilot).
+2026-07-16 17:42:17.270 -06:00 [INF] Obteniendo todos los usuarios
+2026-07-16 17:42:17.695 -06:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[UserManagementAPI.Models.User, EscribirYMejorarCopilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-16 17:42:17.720 -06:00 [INF] Executed action UserManagementAPI.Controllers.UsersController.GetAllUsers (EscribirYMejorarCopilot) in 469.8056ms
+2026-07-16 17:42:17.724 -06:00 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (EscribirYMejorarCopilot)'
+2026-07-16 17:42:17.726 -06:00 [INF] ⬅️ GET /api/Users - 200 - 545ms
+2026-07-16 17:42:17.732 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/api/Users - 200 null application/json; charset=utf-8 557.8096ms
+2026-07-16 17:42:42.186 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5026/api/Users - application/json 119
+2026-07-16 17:42:42.194 -06:00 [INF] ➡️ POST /api/Users iniciada
+2026-07-16 17:42:42.199 -06:00 [INF] CORS policy execution successful.
+2026-07-16 17:42:42.201 -06:00 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (EscribirYMejorarCopilot)'
+2026-07-16 17:42:42.230 -06:00 [INF] Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(UserManagementAPI.Models.CreateUserRequest) on controller UserManagementAPI.Controllers.UsersController (EscribirYMejorarCopilot).
+2026-07-16 17:42:42.283 -06:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-07-16 17:42:42.302 -06:00 [INF] Executed action UserManagementAPI.Controllers.UsersController.CreateUser (EscribirYMejorarCopilot) in 67.2106ms
+2026-07-16 17:42:42.305 -06:00 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (EscribirYMejorarCopilot)'
+2026-07-16 17:42:42.308 -06:00 [INF] ⬅️ POST /api/Users - 400 - 114ms
+2026-07-16 17:42:42.312 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5026/api/Users - 400 null application/problem+json; charset=utf-8 125.6944ms
+2026-07-16 17:43:31.341 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:5026/api/Users - application/json 127
+2026-07-16 17:43:31.347 -06:00 [INF] ➡️ POST /api/Users iniciada
+2026-07-16 17:43:31.351 -06:00 [INF] CORS policy execution successful.
+2026-07-16 17:43:31.353 -06:00 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (EscribirYMejorarCopilot)'
+2026-07-16 17:43:31.355 -06:00 [INF] Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateUser(UserManagementAPI.Models.CreateUserRequest) on controller UserManagementAPI.Controllers.UsersController (EscribirYMejorarCopilot).
+2026-07-16 17:43:31.501 -06:00 [INF] Saved 1 entities to in-memory store.
+2026-07-16 17:43:31.512 -06:00 [INF] Usuario creado: 3 - ram ant
+2026-07-16 17:43:31.517 -06:00 [INF] Executing CreatedAtActionResult, writing value of type 'UserManagementAPI.Models.User'.
+2026-07-16 17:43:31.561 -06:00 [INF] Executed action UserManagementAPI.Controllers.UsersController.CreateUser (EscribirYMejorarCopilot) in 202.0122ms
+2026-07-16 17:43:31.564 -06:00 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (EscribirYMejorarCopilot)'
+2026-07-16 17:43:31.567 -06:00 [INF] ⬅️ POST /api/Users - 201 - 220ms
+2026-07-16 17:43:31.572 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:5026/api/Users - 201 null application/json; charset=utf-8 230.7693ms
+2026-07-16 17:43:40.503 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/api/Users - null null
+2026-07-16 17:43:40.509 -06:00 [INF] ➡️ GET /api/Users iniciada
+2026-07-16 17:43:40.513 -06:00 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (EscribirYMejorarCopilot)'
+2026-07-16 17:43:40.516 -06:00 [INF] Route matched with {action = "GetAllUsers", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllUsers() on controller UserManagementAPI.Controllers.UsersController (EscribirYMejorarCopilot).
+2026-07-16 17:43:40.521 -06:00 [INF] Obteniendo todos los usuarios
+2026-07-16 17:43:40.535 -06:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[UserManagementAPI.Models.User, EscribirYMejorarCopilot, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-16 17:43:40.538 -06:00 [INF] Executed action UserManagementAPI.Controllers.UsersController.GetAllUsers (EscribirYMejorarCopilot) in 18.0065ms
+2026-07-16 17:43:40.542 -06:00 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (EscribirYMejorarCopilot)'
+2026-07-16 17:43:40.544 -06:00 [INF] ⬅️ GET /api/Users - 200 - 35ms
+2026-07-16 17:43:40.554 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/api/Users - 200 null application/json; charset=utf-8 50.4333ms
+2026-07-16 17:44:24.437 -06:00 [INF] Application is shutting down...
+2026-07-16 17:56:04.559 -06:00 [INF] Saved 2 entities to in-memory store.
+2026-07-16 17:56:04.770 -06:00 [INF] Now listening on: http://localhost:5026
+2026-07-16 17:56:04.775 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-16 17:56:04.777 -06:00 [INF] Hosting environment: Development
+2026-07-16 17:56:04.780 -06:00 [INF] Content root path: C:\Programacion\C#\EscribirYMejorarCopilot
+2026-07-16 17:56:10.764 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/index.html - null null
+2026-07-16 17:56:10.972 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/index.html - 200 null text/html;charset=utf-8 210.6931ms
+2026-07-16 17:56:11.000 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui.css - null null
+2026-07-16 17:56:11.000 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/index.css - null null
+2026-07-16 17:56:11.005 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/index.js - null null
+2026-07-16 17:56:11.005 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-16 17:56:11.007 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-bundle.js - null null
+2026-07-16 17:56:11.043 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/index.js - 304 null null 37.7733ms
+2026-07-16 17:56:11.052 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-standalone-preset.js - 304 null null 47.4193ms
+2026-07-16 17:56:11.054 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui.css - 200 26499 text/css 55.2706ms
+2026-07-16 17:56:11.055 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/index.css - 200 152 text/css 55.7315ms
+2026-07-16 17:56:11.078 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/swagger-ui-bundle.js - 304 null null 70.7403ms
+2026-07-16 17:56:11.456 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/openapi/v1.json - null null
+2026-07-16 17:56:11.469 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/swagger/favicon-32x32.png - null null
+2026-07-16 17:56:11.469 -06:00 [WRN] Failed to determine the https port for redirect.
+2026-07-16 17:56:11.478 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/swagger/favicon-32x32.png - 200 628 image/png 9.3796ms
+2026-07-16 17:56:11.488 -06:00 [INF] ➡️ GET /openapi/v1.json iniciada
+2026-07-16 17:56:11.496 -06:00 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-16 17:56:11.902 -06:00 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-07-16 17:56:11.905 -06:00 [INF] ⬅️ GET /openapi/v1.json - 200 - 421ms
+2026-07-16 17:56:11.912 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/openapi/v1.json - 200 null application/json;charset=utf-8 456.3654ms
+2026-07-16 18:02:19.625 -06:00 [INF] Application is shutting down...
